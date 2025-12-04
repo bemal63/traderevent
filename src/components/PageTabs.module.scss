@@ -1,0 +1,21 @@
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tab,
+.tabActive {
+  border-radius: 999px;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tabActive {
+  background: #ffffff;
+  border-color: #d6daf5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}

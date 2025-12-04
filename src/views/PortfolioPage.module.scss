@@ -1,0 +1,89 @@
+.section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0 24px;
+}
+
+.formRow {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  gap: 4px;
+}
+
+.form input,
+.form select {
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #d6d9e5;
+  font-size: 13px;
+}
+
+.primaryButton {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #3b4bff;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.tradesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tradeCard {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f9fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tradeHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.tradeTypeBuy,
+.tradeTypeSell {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.tradeTypeBuy {
+  background: #e6f7ee;
+  color: #1f9254;
+}
+
+.tradeTypeSell {
+  background: #ffecef;
+  color: #c5223a;
+}
+
+.tradeBody {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #555a70;
+}
